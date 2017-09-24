@@ -30,4 +30,4 @@ Syntax:
 
 * required to have placeholders working with unprivileged zrepl
 * not relevant if your mapping does not produce placeholders
-
+* from a practical point of view, it's ok to delegate `userprop` to the pulling zrepl user since it manages all the properties of receivved dataset anyway...
